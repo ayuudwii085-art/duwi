@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* KIRI (logo + menu) */
+.left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+}
+
+.brand-text {
+    font-size: 14px;
+    color: #555;
+}
+
+.menu a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* KANAN */
+.icons span {
+    margin-left: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+.hero {
+    padding: 60px 40px;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Biar teks di kiri */
+.hero-text {
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Dropdown di kanan */
+.filter {
+    margin-top: 10px;
+}
+
+.filter select {
+    padding: 8px 15px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 40px;
+}
+
+/* MODELS SECTION */
+.models {
+    display: flex;
+    gap: 20px;
+    padding: 20px 40px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    background: #fff;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    font-size: 14px;
+    margin: 20px 0 10px;
+}
+
+.box-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 13px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.box:hover {
+    background: #eee;
+}
+
+/* SERIES */
+.series-grid {
+    display: flex;
+    gap: 10px;
+}
+
+.series-box {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* DRIVETRAIN */
+.drive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.drive-box {
+    border: 1px solid #ccc;
+    padding: 15px 5px;
+    text-align: center;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* BMW M */
+.bmw-m {
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ccc; /* GARIS*/
+}
+
+.bmw-m img {
+    width: 60px;
+    margin: 10px 0;
+}
+
+/* RESET */
+.reset {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* CAR CONTENT */
+.cars {
+    flex: 1;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    height: 280px;
+    position: relative;
+}
+
+.card > img:first-of-type {
+    width: 100%;
+    max-height: 140px;
+    object-fit: contain;
+}
+
+.fuel-section {
+    margin-bottom: 40px;
+}
+
+.badge-m {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    width: 28px;
+}
+
+.footer {
+    background: #fff;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* top */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand img {
+    width: 32px;
+}
+
+.signup {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* content */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 40px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* bottom */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    font-size: 13px;
+}
+
+.footer-links a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-social img {
+    width: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.footer {
+    background: #fff;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* top */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand img {
+    width: 32px;
+}
+
+.signup {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* content */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 40px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* bottom */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    font-size: 13px;
+}
+
+.footer-links a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-social img {
+    width: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.bmw-logo {
+    width: 32px;      /* kecil seperti website BMW */
+    height: auto;
+    object-fit: contain;
+}
