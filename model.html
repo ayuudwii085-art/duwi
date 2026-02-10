@@ -2,176 +2,156 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMW Models</title>
-    <link rel="stylesheet" href="style.css">
+    <title>BMW Models1</title>
+    <link rel="stylesheet" href="stylemdl.css">
 </head>
 <body>
 
-    <!-- NAVBAR -->
-    <header class="navbar">
-        <div class="left">
-            <div class="logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="BMW Logo">
-            <img src="img/bmwM.png" alt="">
-            <span class="brand-text">The Ultimate Driving Machine</span>
-        </div>
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-left">
+        <img src="img/logobmw.png" class="bmw-logo">
+        <img src="img/bmwM.png" class="bmw-logo" alt="">
+        <span class="tagline">The Ultimate Driving Machine</span>
 
-        <nav class="menu">
+        <nav>
             <a href="#">Models</a>
             <a href="#">Electric</a>
             <a href="#">Shop Online</a>
             <a href="#">More BMW</a>
         </nav>
+    </div>
+</header>
 
-        <div class="icons">
-            <span>👤</span>
-            <span>📍</span>
-        </div>
-    </header>
-
-    <!-- HERO SECTION -->
-    <section class="hero">
-        <div class="hero-text">
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
         <h1>Discover and configure all BMW models.</h1>
         <p>
-            Explore our latest car models to find the smart technology, innovative features and engine type that's right for you. Simply compare, build and locate your
-            perfect new BMW.
+            Explore our latest car models to find the smart technology,
+            innovative features and engine type that's right for you.
         </p>
-        </div>
-        <div class="filter-top">
-            <select>
-                <option>Default</option>
-                <option>Price (Low to High)</option>
-                <option>Electric</option>
-                <option>SUV</option>
-            </select>
-        </div>
-    </section>
+    </div>
 
-    <!-- MODELS SECTION (YANG KAMU MINTA) -->
-<section class="models">
+    <select class="sort">
+         <option>Default</option>
+         <option>Price (Low to High)</option>
+         <option>Electric</option>
+         <option>SUV</option>
+    </select>
+</section>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- SIDEBAR -->
     <aside class="sidebar">
         <h3>Categories</h3>
-        <div class="box-grid">
-            <div class="box">SUV</div>
-            <div class="box">Touring</div>
-            <div class="box">Sedan</div>
-            <div class="box">Coupé</div>
+        <div class="btn-grid">
+            <button>SUV</button>
+            <button>Touring</button>
+            <button>Sedan</button>
+            <button>Coupé</button>
         </div>
 
         <h3>Series</h3>
-        <div class="series-grid">
-            <div class="series-box">X</div>
-            <div class="series-box">3</div>
-            <div class="series-box">4</div>
-            <div class="series-box">7</div>
+        <div class="btn-grid">
+            <button>X</button>
+            <button>3</button>
+            <button>4</button>
+            <button>7</button>
         </div>
 
-        <h3>Drivetrain</h3>
-        <div class="box-grid">
-            <div class="box">⚡ Electric</div>
-            <div class="box">⛽ Petrol</div>
+        <h3>Drivetrain variants</h3>
+        <div class="btn-grid">
+            <button>Electric</button>
+            <button>Petrol</button>
         </div>
 
         <h3>BMW M</h3>
-        <div class="bmw-m">
-            <img src="img/bmwM.png" alt="BMW M">
-        </div>
-
-        <button class="reset">Reset all</button>
-
+        <img src="img/bmwM.png" class="bmw-m">
+        <hr>
+        <p class="reset">Reset all</p>
     </aside>
 
-    <main class="cars">
-        <section class="fuel-section">
-        <h2>⚡ Full electric (4)</h2>
+    <!-- CONTENT -->
+    <main class="content">
 
-        <div class="card-grid">
+        <h2>⚡ Full electric (4)</h2>
+        <div class="grid">
             <div class="card">
                 <h4>iX</h4>
-                <img src="img/bwmIX.jpg" alt="">
-                <span>Electric</span>
+                <img src="img/bwmIX.jpg" class="car" alt="">
+                <p>Electric</p>
             </div>
-
             <div class="card">
                 <h4>iX3</h4>
-                <img src="img/bmwIX3.jpg" alt="">
-                <span>Electric</span>
+                <img src="img/bmwIX3.jpg" class="car" alt="">
+                <p>Electric</p>
             </div>
-
             <div class="card">
                 <h4>i7</h4>
-               <img src="img/bmwi7.jpg" alt="">
-                <span>Electric</span>
+                <img src="img/bmwi7.jpg" class="car" alt="">
+                <p>Electric</p>
             </div>
-
             <div class="card">
                 <h4>iX1</h4>
-            <img src="img/bmwiX1.jpg" alt="">
-                <span>Electric</span>
+                <img src="img/bwmIX.jpg" class="car" alt="">
+                <p>Electric</p>
             </div>
-        </section>    
-        <!-- PETROL -->
-         <section class="fuel-section">
-<h2 class="section-title">⛽ Petrol (2)</h2>
+        </div>
 
-<div class="card-grid">
-    <div class="card">
-        <h4>M3</h4>
-        <p>M Model</p>
-        <img src="img/BMWm3.jpg" alt="BMW M3">
-        
-        <!--LOGO KECIL-->
-        <img src="img/bmwM.png" class="badge-m" alt="BMW M">
-        
-        <span class="fuel petrol">Petrol</span>
-    </div>
+        <h2>⛽ Petrol (2)</h2>
+        <div class="grid">
+            <div class="card">
+                <h4>M3</h4>
+                <small>M Model</small>
+                <img src="img/BMWm3.jpg" class="car" alt="">
+                <p>Petrol</p>
 
-    <div class="card">
-        <h4>M4</h4>
-        <p>M Model</p>
-        <img src="img/bmwm4.jpg"  alt="BMW M4">
+                 <img src="img/bmwM.png" class="bmw-mini">
+            </div>
+            <div class="card">
+                <h4>M4</h4>
+                <small>M Model</small>
+                <img src="img/bmwm4.jpg" class="car" alt="">
+                <p>Petrol</p>
 
-        <!--LOGO KECIL-->
-        <img src="img/bmwM.png" class="badge-m" alt="BMW M">
+                 <img src="img/bmwM.png" class="bmw-mini">
+            </div>
+        </div>
 
-        <span class="fuel petrol">Petrol</span>
-    </div>
+    </main>
 </div>
 
+<!-- FOOTER -->
 <footer class="bmw-footer">
 
-    <!-- TOP BAR -->
     <div class="footer-top">
-        <div class="footer-top-left">
-            <img src="img/logobmw.png" class="bmw-Logo" alt="BMW">
+        <div>
+            <img src="img/logobmw.png" class="bmw-logo" alt="">
             <span>Stay up to date with all the latest news from BMW.</span>
         </div>
-        <a href="#" class="signup">Sign up &gt;</a>
+        <a href="#">Sign up &gt;</a>
     </div>
 
     <hr>
 
-    <!-- MIDDLE -->
     <div class="footer-main">
-        <div class="footer-col">
+        <div>
             <h4>Contact & Info</h4>
             <p>Customer Support</p>
         </div>
-
-        <div class="footer-col">
+        <div>
             <h4>Assistance & Services</h4>
             <p>MY BMW App</p>
             <p>Warranties</p>
         </div>
-
-        <div class="footer-col">
+        <div>
             <h4>Models</h4>
             <p>Discover and configure<br>all BMW models.</p>
         </div>
-
-        <div class="footer-col">
+        <div>
             <h4>Choose & Buy</h4>
             <p>New Cars Search</p>
         </div>
@@ -179,16 +159,13 @@
 
     <hr>
 
-    <!-- BOTTOM -->
     <div class="footer-bottom">
         <p>Copyright © BMW AG 2025</p>
-
-        <div class="footer-links">
+        <div>
             <a href="#">Legal Disclaimer</a>
             <a href="#">Privacy Policy</a>
         </div>
-
-        <div class="footer-social">
+        <div class="social">
             <img src="img/facebook.png" alt="">
             <img src="img/X.png" alt="">
             <img src="img/Instagram_icon.png..webp" alt="">
@@ -197,9 +174,6 @@
     </div>
 
 </footer>
-
-    </main>
-</section>
 
 </body>
 </html>

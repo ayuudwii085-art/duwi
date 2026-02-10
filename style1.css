@@ -89,14 +89,26 @@ nav a {
 /* HERO */
 /* HERO */
 .hero {
-    position: relative;
-    height: 380px;
-    background: url("img/hero.jpg") center/cover no-repeat;
+    height: 260px; /* tinggi pas seperti BMW */
+    background-image: url("img/mobil.jpg");
+    background-repeat: no-repeat;
+    background-size: 1200px auto; 
+    /* UKURAN MOBIL PAS */
+    background-position: center bottom;
+    /* TENGAH & BAGIAN BAWAH */
+
     display: flex;
-    align-items: flex-end;
-    padding: 40px;
+    align-items: center;
+    padding-left: 60px;
     color: white;
 }
+
+/* TEXT */
+.hero-content h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
 
 /* TEXT */
 .hero-text {
